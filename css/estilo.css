@@ -1,0 +1,25 @@
+/* Folha de Estilo CSS */
+body {
+    font-family: sans-serif, Arial;
+    margin: 24px;
+    background: #CCCCCC;
+}
+
+label{
+    color: blue;
+    display: block; /* um abaixo do outro */
+    margin-top: 8px;
+}
+button{
+    background: #007BFF;
+    color: white;
+    padding: 8px 16px; /*1o na vertical, 2o na horizontal*/
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    margin-top: 16px;
+}
+button:hover{/*hover é a propriedade quando o mouse passa sobre o item*/
+    background: #0056b3;
+    color: yellow;
+}
